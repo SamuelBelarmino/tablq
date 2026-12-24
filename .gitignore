@@ -1,0 +1,32 @@
+# Material pessoal
+estudos/
+pessoal/
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+appsettings.Local.json
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+
+# Front-end
+node_modules/
+dist/
+coverage/
+*.local
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
